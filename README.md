@@ -23,7 +23,7 @@
 - 🎓 Estudo **Ciência da Computação** na **FMU**
 - 💻 Atualmente trabalho com **Suporte Técnico** (1 ano de experiência)
 - 🎯 Meu foco agora é conquistar minha primeira vaga como **Desenvolvedor Jr**
-- 🐍 Estou aprendendo **Python**, **PostgreSQL** e, em breve, **Git**
+- 🐍 Conhecimentos em Python, FastAPI, PostgreSQL e Git/GitHub
 - 🔍 Sou muito curioso e adoro aprender coisas novas
 - 📫 Quer trocar uma ideia? Me chama no LinkedIn ou manda um e-mail!
 
