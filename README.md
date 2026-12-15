@@ -1,17 +1,11 @@
 <!-- ============================================================
   🎨 COMO PERSONALIZAR
-  - Cor de destaque: troque "A78BFA" em todo o arquivo (Ctrl+H)
-  - Frases digitando: edite &lines= (separe com ;  e use + no lugar de espaço)
+  - Textos do terminal: edite o arquivo terminal.svg (linhas <text>)
   - Tecnologias: edite a lista ?i= do skillicons.dev (nomes em https://skillicons.dev)
 ============================================================ -->
 
-<h1 align="center">
-  <img src="https://skillicons.dev/icons?i=bash" width="42" align="center" alt="terminal" />
-  &nbsp;Olá! Eu sou o Luís
-</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Desenvolvedor+Python+em+forma%C3%A7%C3%A3o;Back-end+com+FastAPI+e+PostgreSQL;Em+busca+da+primeira+vaga+Dev+Jr" alt="Typing SVG" />
+  <img src="./terminal.svg" width="100%" alt="Terminal do Luís" />
 </p>
 
 <h3 align="center">Vamos nos conectar e bater um papo!</h3>
@@ -38,5 +32,3 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,git,github,vscode,linux,docker&theme=dark&perline=8" alt="Tecnologias" />
 </p>
-
-<br />
