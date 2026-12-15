@@ -40,14 +40,3 @@
 </p>
 
 <br />
-
-### 📊 Estatísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LuisFontenele&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=c9d1d9&locale=pt-br" alt="GitHub Stats" />
-  <img height="160" src="https://streak-stats.demolab.com/?user=LuisFontenele&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&stroke=30363d&locale=pt_BR" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisFontenele&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9&locale=pt-br" alt="Top Languages" />
-</p>
