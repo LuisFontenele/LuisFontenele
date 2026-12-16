@@ -29,6 +29,7 @@
 - 🎓 Estudante de **Ciência da Computação** na **FMU**
 - 🛠️ **Suporte Técnico** há 1 ano, resolvendo problemas de verdade todos os dias
 - 🐍 Construindo APIs com **Python + FastAPI + PostgreSQL**
+- 🎨 Prototipação de interfaces no **Figma**
 - 🎯 Foco atual: minha primeira vaga como **Desenvolvedor Jr**
 
 <br />
@@ -36,5 +37,5 @@
 ### ⚡ Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,git,github,vscode,linux,docker&theme=dark&perline=8" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,git,github,vscode,linux,docker,figma&theme=dark&perline=9" alt="Tecnologias" />
 </p>
